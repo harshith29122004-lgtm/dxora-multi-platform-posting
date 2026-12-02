@@ -1,5 +1,8 @@
 # Automated Multi-Platform Posting System
 
+> **Demo availability:** This repository is a local development project; no public hosted demo has been verified. Follow the setup or example instructions below. [Developer portfolio](https://harshith29122004-lgtm.github.io/portfolio/).
+
+
 This project accepts one short message and attempts to publish it to five services. Each platform has a separate connector and returns its own result. A problem with one account should not cancel the other posting attempts.
 
 ## Platforms
